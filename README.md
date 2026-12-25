@@ -2,7 +2,7 @@
 
 A small island in the MacBook notch that shows what matters now: your next event, the song that plays, subscriptions that renew soon, and a shelf for files. If you use Claude on your Mac, it also shows your threads and plan limits.
 
-**[Download NotchIsland (DMG)](https://github.com/lakshithalk/Apple-Notch-Island-for-Intel-and-Apple-Silicon/releases/latest)**
+**[Download NotchIsland (DMG)](https://github.com/lakshithalk/Apple-Notch-Island-for-Intel-and-Apple-Silicon/releases/latest/download/NotchIsland.dmg)**
 
 This is a test version. One file works on Apple silicon and Intel Macs, with macOS 14 (Sonoma) or newer. It is tested on Apple silicon. The Intel part passed its self-checks under Rosetta, but nobody has tried it on a real Intel Mac yet.
 
@@ -22,7 +22,16 @@ For music, install [Homebrew](https://brew.sh) and run `brew install media-contr
 - Files that you drop on the shelf.
 - If you use Claude: the names, folders and status of your Claude threads, and your plan limits. macOS does not ask before this.
 
-The app has no server and no tracking. Your subscriptions list stays on your Mac. To get the plan limits, it runs Claude Code on your Mac, which contacts Anthropic with your own account.
+All of this stays on your Mac. To get the plan limits, it runs Claude Code on your Mac, which contacts Anthropic with your own account.
+
+## Anonymous reports (off until you say yes)
+
+The app asks once if it may send reports to its developer. You can change this in the menu bar menu.
+
+- **Sent:** app version, macOS version, Mac model and chip, notch and screen count, which permissions are on, if `media-control` is installed, error codes, and where in the code a crash happened. A random number links the reports from one Mac.
+- **Never sent:** your name, calendar, reminders, music, files, subscriptions or Claude threads.
+
+Reports go to [PostHog](https://posthog.com) in the EU.
 
 ## Remove
 
