@@ -9,9 +9,8 @@ This is a test version. One file works on Apple silicon and Intel Macs, with mac
 ## Install
 
 1. Open the DMG and drag NotchIsland to the Applications folder.
-2. Open it from Applications. macOS blocks it the first time, because the app is not notarized by Apple.
-3. Open **System Settings > Privacy & Security**, scroll down to the message about NotchIsland, and click **Open Anyway**. Do this only if you trust the person who sent you here.
-4. Rest the pointer on the notch. On a Mac without a notch, touch the small black line at the top centre.
+2. Open it from Applications. If macOS asks, click **Open**. Apple checked (notarized) the app, and the developer shown is KNOXIT Ltd.
+3. Rest the pointer on the notch. On a Mac without a notch, touch the small black line at the top centre.
 
 For music, install [Homebrew](https://brew.sh) and run `brew install media-control`.
 
